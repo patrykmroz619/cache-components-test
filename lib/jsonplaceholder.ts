@@ -57,6 +57,7 @@ export async function getUser(id: number): Promise<JsonPlaceholderUser> {
 }
 
 export async function getTodosNoStore(limit = 5): Promise<JsonPlaceholderTodo[]> {
+  await wait(1000);
   return fetchJson<JsonPlaceholderTodo[]>(`/todos?_limit=${limit}`, {
     cache: "no-store",
   });
