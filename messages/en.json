@@ -1,0 +1,25 @@
+{
+  "HomePage": {
+    "title": "Next.js 16 Cache Components example",
+    "description": "Data comes from JSONPlaceholder. Refresh the page and compare the timestamps.",
+    "note": "Note: caching behavior differs in development; for the clearest results run next build then next start.",
+    "usersLoading": "Loading users...",
+    "todosLoading": "Loading todos...",
+    "languageLabel": "Language"
+  },
+  "CachedPosts": {
+    "title": "Cached Posts (Cache Components)",
+    "renderedAt": "Rendered at",
+    "fetchedPosts": "Fetched posts: {count}"
+  },
+  "CachedUser": {
+    "title": "Cached User (Cache Components)",
+    "renderedAt": "Rendered at"
+  },
+  "NoStoreTodos": {
+    "title": "Uncached Todos (no-store)",
+    "description": "This component fetches with",
+    "descriptionTail": "so it refetches on every request.",
+    "renderedAt": "Rendered at"
+  }
+}

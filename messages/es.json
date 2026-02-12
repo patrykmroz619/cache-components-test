@@ -1,0 +1,25 @@
+{
+  "HomePage": {
+    "title": "Ejemplo de Cache Components en Next.js 16",
+    "description": "Los datos provienen de JSONPlaceholder. Recarga la página y compara las marcas de tiempo.",
+    "note": "Nota: el comportamiento de caché difiere en desarrollo; para ver resultados más claros ejecuta next build y luego next start.",
+    "usersLoading": "Cargando usuarios...",
+    "todosLoading": "Cargando tareas...",
+    "languageLabel": "Idioma"
+  },
+  "CachedPosts": {
+    "title": "Publicaciones en caché (Cache Components)",
+    "renderedAt": "Renderizado en",
+    "fetchedPosts": "Publicaciones obtenidas: {count}"
+  },
+  "CachedUser": {
+    "title": "Usuario en caché (Cache Components)",
+    "renderedAt": "Renderizado en"
+  },
+  "NoStoreTodos": {
+    "title": "Tareas sin caché (no-store)",
+    "description": "Este componente obtiene datos con",
+    "descriptionTail": "así que vuelve a consultarlos en cada solicitud.",
+    "renderedAt": "Renderizado en"
+  }
+}

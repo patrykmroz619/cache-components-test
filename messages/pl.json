@@ -1,0 +1,25 @@
+{
+  "HomePage": {
+    "title": "Przykład Next.js 16 Cache Components",
+    "description": "Dane pochodzą z JSONPlaceholder. Odśwież stronę i porównaj znaczniki czasu.",
+    "note": "Uwaga: zachowanie cache różni się w trybie deweloperskim; dla najczytelniejszych wyników uruchom next build, a potem next start.",
+    "usersLoading": "Ładowanie użytkowników...",
+    "todosLoading": "Ładowanie zadań...",
+    "languageLabel": "Język"
+  },
+  "CachedPosts": {
+    "title": "Cache'owane posty (Cache Components)",
+    "renderedAt": "Wyrenderowano",
+    "fetchedPosts": "Pobrane posty: {count}"
+  },
+  "CachedUser": {
+    "title": "Cache'owany użytkownik (Cache Components)",
+    "renderedAt": "Wyrenderowano"
+  },
+  "NoStoreTodos": {
+    "title": "Niecache'owane zadania (no-store)",
+    "description": "Ten komponent pobiera dane z",
+    "descriptionTail": "więc odświeża dane przy każdym żądaniu.",
+    "renderedAt": "Wyrenderowano"
+  }
+}
